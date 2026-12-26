@@ -1,0 +1,73 @@
+{
+  "node_id": "NODE_02",
+  "name": "Bravo",
+  "peer_id": "NODE_01",
+  "gps_interval_s": 1,
+  "brightness": 100,
+  "sound": true,
+  "location_logging": true,
+  "gps": {
+    "start_lat": 20.4625,
+    "start_lon": 85.883,
+    "altitude_m": 30.0,
+    "satellites": 7,
+    "hdop": 1.4,
+    "source": "simulated",
+    "mode": "route",
+    "route": "cuttack_road",
+    "ttff_s": 2.0,
+    "reacquire_s": 1.0,
+    "noise_m": 1.0
+  },
+  "battery": {
+    "start_pct": 64.0,
+    "drain_pct_per_min": 0.3,
+    "charge_pct_per_min": 2.0,
+    "tx_extra_drain_pct_per_min": 3.0
+  },
+  "radio": {
+    "region": "IN",
+    "freq_mhz": 866.0,
+    "sf": 9,
+    "bw_khz": 125,
+    "cr": 5
+  },
+  "wifi": {
+    "enabled": true,
+    "ssid": "SimNet",
+    "in_range": true
+  },
+  "discord": {
+    "enabled": false,
+    "categories": {
+      "low_battery": true,
+      "peer": true,
+      "boot": false,
+      "message": false,
+      "delivery": true
+    }
+  },
+  "address": 2,
+  "peer_address": 1,
+  "peer_name": "Alpha",
+  "protocol": {
+    "ack_timeout_s": 4.0,
+    "max_retries": 3
+  },
+  "location": {
+    "beacon_interval_s": 60,
+    "first_beacon_delay_s": 5
+  },
+  "map": {
+    "paths": [
+      "maps/desktop/odisha.mbtiles",
+      "maps/desktop/demo.mbtiles"
+    ]
+  },
+  "storage": {
+    "gps_log_interval_s": 10,
+    "flush_interval_s": 30,
+    "max_messages": 2000,
+    "history_messages": 200
+  }
+}

@@ -1,0 +1,10 @@
+data/
+.venv/
+__pycache__/
+*.pyc
+secrets.json
+maps/source/*.pbf
+maps/source/*.gpkg
+maps/source/*.part
+maps/desktop/odisha.mbtiles
+maps/esp32/*/

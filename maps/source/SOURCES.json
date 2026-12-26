@@ -1,0 +1,58 @@
+{
+  "odisha_boundary.geojson": {
+    "url": "https://nominatim.openstreetmap.org/search",
+    "osm_id": 1984022,
+    "bbox": [
+      81.3885855,
+      17.8122733,
+      87.4861351,
+      22.5675932
+    ],
+    "md5": "6efedf7f32a5cfc3d1fc6a5d3ee82e9d",
+    "sha256": "6c51271bcf1c45d7191a11630e5ef92b1a011726652452f682f32240d6688970",
+    "bytes": 594705,
+    "recorded_utc": "2026-12-26T17:08:13+00:00",
+    "license": "Map data (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0 - https://www.openstreetmap.org/copyright"
+  },
+  "india-latest.osm.pbf": {
+    "url": "https://download.geofabrik.de/asia/india-latest.osm.pbf",
+    "md5": "0383b896698e2c8817fb4418e8b58d12",
+    "sha256": "ae9c3868b0e411ee4ab287604e3ef73db043b448d98e7b7ace40d77db6b36c43",
+    "bytes": 1726060890,
+    "recorded_utc": "2026-12-26T17:13:21+00:00",
+    "license": "Map data (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0 - https://www.openstreetmap.org/copyright"
+  },
+  "odisha.gpkg": {
+    "derived_from": [
+      "india-latest.osm.pbf",
+      "odisha_boundary.geojson"
+    ],
+    "tool": "ogr2ogr",
+    "layers": {
+      "points": 77831,
+      "lines": 191996,
+      "multilinestrings": 280,
+      "multipolygons": 170643,
+      "other_relations": 88
+    },
+    "md5": "9cfa0531b8a8bd6e3e2b7d90a82f32d0",
+    "sha256": "8556a3a210c474c54c6f3da9d1b1da0855123602261da49ce38628906918cf25",
+    "bytes": 196550656,
+    "recorded_utc": "2026-12-26T18:11:45+00:00",
+    "license": "Map data (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0 - https://www.openstreetmap.org/copyright"
+  },
+  "odisha.mbtiles": {
+    "derived_from": [
+      "odisha.gpkg",
+      "odisha_boundary.geojson"
+    ],
+    "tool": "QGIS native:tilesxyzmbtiles",
+    "zoom": [
+      5,
+      13
+    ],
+    "verified_ok": true,
+    "recorded_utc": "2026-12-26T18:24:28+00:00",
+    "license": "Map data (c) OpenStreetMap contributors, Open Database License (ODbL) 1.0 - https://www.openstreetmap.org/copyright"
+  }
+}
